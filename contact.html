@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Smart Vtek</title>
+  <meta name="description" content="Let's build something intelligent. Connect with Smart Vtek to discuss AI, predictive analytics, technology consulting, data engineering, or blockchain initiatives." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Smart Vtek Home">
+        <img src="assets/logo.png" alt="SV | Smart Vtek" />
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+
+        <div class="nav-dropdown">
+          <a href="services.html" class="nav-link nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+            Services
+            <svg class="nav-dropdown__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="nav-dropdown__panel" role="menu">
+            <div class="dropdown-grid">
+              <a href="ai-predictive-analytics.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/><circle cx="12" cy="12" r="3.5"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">AI &amp; Predictive Analytics</span>
+                  <span class="dropdown-item__desc">Machine learning, forecasting, and generative AI.</span>
+                </span>
+              </a>
+              <a href="ai-technology-consulting.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">AI-driven Technology Consulting</span>
+                  <span class="dropdown-item__desc">AI strategy, transformation, and architecture.</span>
+                </span>
+              </a>
+              <a href="data-engineering-analytics.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">Data Engineering &amp; Analytics</span>
+                  <span class="dropdown-item__desc">Pipelines, warehousing, BI, and governance.</span>
+                </span>
+              </a>
+              <a href="blockchain-technology.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 4.5v11L12 22l-8-4.5v-11L12 2Z"/><path d="m12 22V11"/><path d="m20 6.5-8 4.5-8-4.5"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">Blockchain Technology</span>
+                  <span class="dropdown-item__desc">Smart contracts, dApps, and enterprise trust.</span>
+                </span>
+              </a>
+            </div>
+            <div class="dropdown-footer">
+              <span class="dropdown-footer__label">Explore all capabilities</span>
+              <a href="services.html" class="dropdown-footer__link">All Services &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="contact.html" class="nav-link is-active">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#enquiry-form" class="btn btn--primary btn--sm">Submit Enquiry</a>
+        <button class="mobile-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" aria-label="Mobile navigation">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+      <li>
+        <button class="mobile-nav-link" type="button" data-mobile-services aria-expanded="false">
+          Services
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="mobile-subnav">
+          <li><a href="services.html">All Services Overview</a></li>
+          <li><a href="ai-predictive-analytics.html">AI &amp; Predictive Analytics</a></li>
+          <li><a href="ai-technology-consulting.html">AI-driven Technology Consulting</a></li>
+          <li><a href="data-engineering-analytics.html">Data Engineering &amp; Analytics</a></li>
+          <li><a href="blockchain-technology.html">Blockchain Technology</a></li>
+        </ul>
+      </li>
+      <li><a href="contact.html" class="mobile-nav-link is-active">Contact Us</a></li>
+    </ul>
+    <div class="mobile-drawer__cta">
+      <a href="#enquiry-form" class="btn btn--primary">Submit Enquiry</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Full-Width Architectural Dark Contact Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="hero-grid hero-grid--inner">
+          <div class="page-hero__inner">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html">Home</a>
+              <span class="breadcrumb__sep">/</span>
+              <span>Contact Us</span>
+            </nav>
+            <div>
+              <span class="pill-badge">
+                <span class="pill-badge__dot" aria-hidden="true"></span>
+                Let's Connect
+              </span>
+            </div>
+            <h1>Let's Build Something Intelligent.</h1>
+            <p class="page-hero__subtitle">Your Next Technology Journey Starts Here.</p>
+            <div class="page-hero__lead">
+              <p>
+                Have an idea, a business challenge or a technology initiative? Let's connect and explore how Smart Vtek can help turn your vision into reality.
+              </p>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="hero-media">
+              <img src="assets/images/about-innovation.jpg" alt="Connect with Smart Vtek for intelligent business transformation" loading="eager" />
+              <figcaption class="hero-media__caption">Start Your Project</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get in Touch & Contact Details -->
+    <section id="enquiry-form" class="section">
+      <div class="container">
+        <div class="section-header reveal" style="margin-bottom: 44px;">
+          <span class="eyebrow">Get in Touch</span>
+          <h2>Tell Us About Your Initiative.</h2>
+          <p>
+            Whether you are looking to implement AI solutions, develop a data platform, explore technology consulting or build blockchain applications, our team would be happy to understand your requirements.
+          </p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <!-- Enquiry Form -->
+          <div class="form-card">
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="fullName">Full Name *</label>
+                  <input type="text" id="fullName" name="fullName" placeholder="Your full name" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="email">Work Email *</label>
+                  <input type="email" id="email" name="email" placeholder="you@company.com" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="company">Company / Organization</label>
+                  <input type="text" id="company" name="company" placeholder="Your organization name" />
+                </div>
+
+                <div class="form-field">
+                  <label for="service">Area of Interest</label>
+                  <select id="service" name="service">
+                    <option value="">Select a capability</option>
+                    <option value="ai-predictive-analytics">AI &amp; Predictive Analytics</option>
+                    <option value="ai-technology-consulting">AI-driven Technology Consulting</option>
+                    <option value="data-engineering-analytics">Data Engineering &amp; Analytics</option>
+                    <option value="blockchain-technology">Blockchain Technology</option>
+                    <option value="general">General Business Enquiry</option>
+                  </select>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="message">How Can We Help? *</label>
+                  <textarea id="message" name="message" placeholder="Share your goals, timeline, or technology challenge..." required></textarea>
+                </div>
+              </div>
+
+              <div style="margin-top: 24px;">
+                <button type="submit" class="btn btn--primary">
+                  Submit Enquiry
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </button>
+              </div>
+
+              <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <!-- Contact Information -->
+          <div class="info-stack">
+            <div class="info-card">
+              <div class="info-card__row">
+                <div class="info-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div>
+                  <div class="info-card__label">Email</div>
+                  <a href="mailto:info@smartvtek.com" class="info-card__value">info@smartvtek.com</a>
+                  <p class="info-card__hint">Official business enquiries &amp; consultations</p>
+                  <button type="button" class="copy-btn" data-copy="info@smartvtek.com">Copy Email</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card__row">
+                <div class="info-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <div class="info-card__label">Phone</div>
+                  <div class="info-card__value">[Official Contact Number]</div>
+                  <p class="info-card__hint">Direct line for client &amp; partner discussions</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card__row">
+                <div class="info-card__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <div class="info-card__label">Address</div>
+                  <div class="info-card__value">[Office Address]</div>
+                  <p class="info-card__hint">Smart Vtek headquarters</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Statement -->
+    <section class="section section--subtle section--compact">
+      <div class="container">
+        <div class="section-header section-header--center reveal" style="margin-bottom: 0;">
+          <span class="eyebrow">Smart Vtek</span>
+          <h2>Ideas Become Innovation When We Build Them Together.</h2>
+          <p>
+            Connect with Smart Vtek and take the next step towards intelligent business transformation.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" aria-label="Smart Vtek Home">
+            <img src="assets/logo-light.png" alt="SV | Smart Vtek" />
+          </a>
+          <p>
+            Empowering businesses with Artificial Intelligence, predictive analytics, modern data engineering, and emerging technology solutions.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="ai-predictive-analytics.html">AI &amp; Predictive Analytics</a></li>
+            <li><a href="ai-technology-consulting.html">AI-driven Technology Consulting</a></li>
+            <li><a href="data-engineering-analytics.html">Data Engineering &amp; Analytics</a></li>
+            <li><a href="blockchain-technology.html">Blockchain Technology</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Submit Enquiry</a></li>
+            <li><a href="mailto:info@smartvtek.com">info@smartvtek.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Smart Vtek. All rights reserved.</p>
+        <p class="footer-tagline"><span></span> Intelligence That Drives Innovation.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Vtek — Intelligence That Drives Innovation</title>
+  <meta name="description" content="Smart Vtek empowers businesses with Artificial Intelligence, predictive analytics, data engineering, technology consulting, and blockchain solutions." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Smart Vtek Home">
+        <img src="assets/logo.png" alt="SV | Smart Vtek" />
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link is-active">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+
+        <div class="nav-dropdown">
+          <a href="services.html" class="nav-link nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+            Services
+            <svg class="nav-dropdown__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="nav-dropdown__panel" role="menu">
+            <div class="dropdown-grid">
+              <a href="ai-predictive-analytics.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/><circle cx="12" cy="12" r="3.5"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">AI &amp; Predictive Analytics</span>
+                  <span class="dropdown-item__desc">Machine learning, forecasting, and generative AI.</span>
+                </span>
+              </a>
+              <a href="ai-technology-consulting.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">AI-driven Technology Consulting</span>
+                  <span class="dropdown-item__desc">AI strategy, transformation, and architecture.</span>
+                </span>
+              </a>
+              <a href="data-engineering-analytics.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">Data Engineering &amp; Analytics</span>
+                  <span class="dropdown-item__desc">Pipelines, warehousing, BI, and governance.</span>
+                </span>
+              </a>
+              <a href="blockchain-technology.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 4.5v11L12 22l-8-4.5v-11L12 2Z"/><path d="m12 22V11"/><path d="m20 6.5-8 4.5-8-4.5"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">Blockchain Technology</span>
+                  <span class="dropdown-item__desc">Smart contracts, dApps, and enterprise trust.</span>
+                </span>
+              </a>
+            </div>
+            <div class="dropdown-footer">
+              <span class="dropdown-footer__label">Explore all capabilities</span>
+              <a href="services.html" class="dropdown-footer__link">All Services &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Get in Touch</a>
+        <button class="mobile-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" aria-label="Mobile navigation">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link is-active">Home</a></li>
+      <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+      <li>
+        <button class="mobile-nav-link" type="button" data-mobile-services aria-expanded="false">
+          Services
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="mobile-subnav">
+          <li><a href="services.html">All Services Overview</a></li>
+          <li><a href="ai-predictive-analytics.html">AI &amp; Predictive Analytics</a></li>
+          <li><a href="ai-technology-consulting.html">AI-driven Technology Consulting</a></li>
+          <li><a href="data-engineering-analytics.html">Data Engineering &amp; Analytics</a></li>
+          <li><a href="blockchain-technology.html">Blockchain Technology</a></li>
+        </ul>
+      </li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact Us</a></li>
+    </ul>
+    <div class="mobile-drawer__cta">
+      <a href="contact.html" class="btn btn--primary">Get in Touch</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero-dark">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="pill-badge">
+              <span class="pill-badge__dot" aria-hidden="true"></span>
+              Smart Vtek &middot; Intelligent Technology
+            </div>
+            <h1 class="hero-title">Intelligence That Drives Innovation.</h1>
+            <p class="hero-subtitle">Transforming Businesses Through AI &amp; Data.</p>
+            <p class="hero-desc">
+              Empowering businesses with intelligent technology, advanced analytics and data-driven solutions to simplify complexity, accelerate innovation and unlock new opportunities for growth.
+            </p>
+            <div class="btn-group">
+              <a href="services.html" class="btn btn--primary">
+                Explore Our Services
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="contact.html" class="btn btn--ghost-dark">Get in Touch</a>
+            </div>
+          </div>
+
+          <!-- High-Visibility Brand Intelligence Visual -->
+          <div class="hero-visual">
+            <figure class="hero-media">
+              <img src="assets/images/hero-intelligence.jpg" alt="Smart Vtek layered AI and data intelligence architecture" loading="eager" />
+              <figcaption class="hero-media__caption">AI &middot; Data &middot; Emerging Tech</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who We Are -->
+    <section class="section">
+      <div class="container">
+        <div class="split-grid reveal">
+          <div>
+            <span class="eyebrow">Who We Are</span>
+            <h2 style="font-size: clamp(1.55rem, 3.1vw, 2.55rem);">Building Smarter Businesses Through Intelligent Technology.</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Smart Vtek is a technology solutions company focused on helping businesses harness the power of Artificial Intelligence, data and emerging technologies. We combine technical expertise with business understanding to develop solutions that address real-world challenges.
+            </p>
+            <p>
+              From AI-powered applications and predictive analytics to modern data engineering and blockchain solutions, we help organizations embrace innovation, improve operational efficiency and make informed decisions.
+            </p>
+            <div style="padding-top: 8px;">
+              <a href="about.html" class="card__link" style="margin-top: 0;">
+                Learn more about Smart Vtek
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Core Expertise -->
+    <section id="expertise" class="section section--subtle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Our Core Expertise</span>
+          <h2>Four Capabilities Built for Modern Enterprise Transformation.</h2>
+          <p>Focused engineering and strategic advisory across Artificial Intelligence, data platforms, and decentralized systems.</p>
+        </div>
+
+        <div class="card-grid reveal">
+          <a href="ai-predictive-analytics.html" class="card card--interactive card--media">
+            <div class="card__media">
+              <img src="assets/images/service-ai-analytics.jpg" alt="AI and Predictive Analytics visualization" loading="lazy" />
+              <span class="card__media-badge">01 / AI</span>
+            </div>
+            <div class="card__body">
+              <h3>AI &amp; Predictive Analytics</h3>
+              <p>
+                Unlock business intelligence through Artificial Intelligence, machine learning and predictive modelling. We help organizations identify patterns, anticipate trends and make data-driven decisions.
+              </p>
+              <span class="card__link">
+                Explore capability
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a href="ai-technology-consulting.html" class="card card--interactive card--media">
+            <div class="card__media">
+              <img src="assets/images/service-consulting.jpg" alt="AI-driven Technology Consulting strategic roadmap visualization" loading="lazy" />
+              <span class="card__media-badge">02 / Consulting</span>
+            </div>
+            <div class="card__body">
+              <h3>AI-driven Technology Consulting</h3>
+              <p>
+                Navigate digital transformation with the right technology strategy. We help businesses identify AI opportunities, modernize processes and adopt technologies aligned with their objectives.
+              </p>
+              <span class="card__link">
+                Explore capability
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a href="data-engineering-analytics.html" class="card card--interactive card--media">
+            <div class="card__media">
+              <img src="assets/images/service-data-engineering.jpg" alt="Data Engineering and Analytics pipelines visualization" loading="lazy" />
+              <span class="card__media-badge">03 / Data</span>
+            </div>
+            <div class="card__body">
+              <h3>Data Engineering &amp; Analytics</h3>
+              <p>
+                Transform fragmented information into structured, reliable and actionable data. We build data foundations that support advanced analytics, business intelligence and AI adoption.
+              </p>
+              <span class="card__link">
+                Explore capability
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a href="blockchain-technology.html" class="card card--interactive card--media">
+            <div class="card__media">
+              <img src="assets/images/service-blockchain.jpg" alt="Blockchain decentralized network visualization" loading="lazy" />
+              <span class="card__media-badge">04 / Blockchain</span>
+            </div>
+            <div class="card__body">
+              <h3>Blockchain Technology</h3>
+              <p>
+                Explore decentralized technologies to improve transparency, security and trust. We help businesses identify and develop blockchain applications aligned with their needs.
+              </p>
+              <span class="card__link">
+                Explore capability
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Smart Vtek -->
+    <section class="section">
+      <div class="container">
+        <div class="split-grid reveal">
+          <div>
+            <span class="eyebrow">Why Smart Vtek?</span>
+            <h2 style="font-size: clamp(1.55rem, 3.1vw, 2.5rem);">Technology Expertise With a Business-First Approach.</h2>
+          </div>
+          <div class="prose">
+            <p>
+              We believe successful technology transformation begins with understanding business challenges. Our approach combines innovation, strategic thinking and practical implementation to create solutions that deliver lasting value.
+            </p>
+            <p>
+              We focus on building intelligent, scalable and adaptable technology solutions that evolve with changing business requirements.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillar-list reveal">
+          <div class="pillar-item">
+            <div class="pillar-item__accent"></div>
+            <h4>Intelligent</h4>
+            <p>Purpose-built AI and data intelligence designed around measurable operational outcomes.</p>
+          </div>
+          <div class="pillar-item">
+            <div class="pillar-item__accent"></div>
+            <h4>Scalable</h4>
+            <p>Modern engineering foundations engineered to grow smoothly alongside enterprise demand.</p>
+          </div>
+          <div class="pillar-item">
+            <div class="pillar-item__accent"></div>
+            <h4>Adaptable</h4>
+            <p>Flexible architectures built to evolve as markets, processes, and priorities shift.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Approach -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Our Approach</span>
+          <h2>Understand. Strategize. Engineer. Transform.</h2>
+          <p>
+            We begin by understanding your business needs, identify the right technology opportunities, engineer suitable solutions and support their integration into your business environment.
+          </p>
+        </div>
+
+        <div class="process-grid reveal">
+          <div class="process-step">
+            <div class="process-step__num">01 <span></span></div>
+            <h3>Understand</h3>
+            <p>Deeply examine your business needs, operational workflows, and existing technology landscape.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-step__num">02 <span></span></div>
+            <h3>Strategize</h3>
+            <p>Identify the right AI, data, and emerging technology opportunities aligned with clear goals.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-step__num">03 <span></span></div>
+            <h3>Engineer</h3>
+            <p>Architect and develop reliable, scalable solutions tailored for practical real-world performance.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-step__num">04 <span></span></div>
+            <h3>Transform</h3>
+            <p>Support seamless integration into your business environment for sustained, measurable value.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner__content">
+            <span class="eyebrow eyebrow--dark">Get Started</span>
+            <h2>Ready to Make Your Business Smarter?</h2>
+            <p>
+              Discover how Artificial Intelligence, data and emerging technologies can help your organization move forward.
+            </p>
+          </div>
+          <div class="cta-banner__action">
+            <a href="contact.html" class="btn btn--primary">
+              Let's Talk Business
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" aria-label="Smart Vtek Home">
+            <img src="assets/logo-light.png" alt="SV | Smart Vtek" />
+          </a>
+          <p>
+            Empowering businesses with Artificial Intelligence, predictive analytics, modern data engineering, and emerging technology solutions.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="ai-predictive-analytics.html">AI &amp; Predictive Analytics</a></li>
+            <li><a href="ai-technology-consulting.html">AI-driven Technology Consulting</a></li>
+            <li><a href="data-engineering-analytics.html">Data Engineering &amp; Analytics</a></li>
+            <li><a href="blockchain-technology.html">Blockchain Technology</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Submit Enquiry</a></li>
+            <li><a href="mailto:info@smartvtek.com">info@smartvtek.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Smart Vtek. All rights reserved.</p>
+        <p class="footer-tagline"><span></span> Intelligence That Drives Innovation.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

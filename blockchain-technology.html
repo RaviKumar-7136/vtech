@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blockchain Technology — Smart Vtek</title>
+  <meta name="description" content="Building trust through decentralized innovation. Secure, transparent, and connected blockchain consulting, smart contracts, dApps, and enterprise integration by Smart Vtek." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Smart Vtek Home">
+        <img src="assets/logo.png" alt="SV | Smart Vtek" />
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+
+        <div class="nav-dropdown">
+          <a href="services.html" class="nav-link nav-dropdown__trigger is-active" aria-expanded="false" aria-haspopup="true">
+            Services
+            <svg class="nav-dropdown__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="nav-dropdown__panel" role="menu">
+            <div class="dropdown-grid">
+              <a href="ai-predictive-analytics.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/><circle cx="12" cy="12" r="3.5"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">AI &amp; Predictive Analytics</span>
+                  <span class="dropdown-item__desc">Machine learning, forecasting, and generative AI.</span>
+                </span>
+              </a>
+              <a href="ai-technology-consulting.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">AI-driven Technology Consulting</span>
+                  <span class="dropdown-item__desc">AI strategy, transformation, and architecture.</span>
+                </span>
+              </a>
+              <a href="data-engineering-analytics.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">Data Engineering &amp; Analytics</span>
+                  <span class="dropdown-item__desc">Pipelines, warehousing, BI, and governance.</span>
+                </span>
+              </a>
+              <a href="blockchain-technology.html" class="dropdown-item is-active" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 4.5v11L12 22l-8-4.5v-11L12 2Z"/><path d="m12 22V11"/><path d="m20 6.5-8 4.5-8-4.5"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">Blockchain Technology</span>
+                  <span class="dropdown-item__desc">Smart contracts, dApps, and enterprise trust.</span>
+                </span>
+              </a>
+            </div>
+            <div class="dropdown-footer">
+              <span class="dropdown-footer__label">Explore all capabilities</span>
+              <a href="services.html" class="dropdown-footer__link">All Services &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Get in Touch</a>
+        <button class="mobile-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" aria-label="Mobile navigation">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+      <li>
+        <button class="mobile-nav-link is-active" type="button" data-mobile-services aria-expanded="true">
+          Services
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="transform: rotate(180deg);"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="mobile-subnav is-open">
+          <li><a href="services.html">All Services Overview</a></li>
+          <li><a href="ai-predictive-analytics.html">AI &amp; Predictive Analytics</a></li>
+          <li><a href="ai-technology-consulting.html">AI-driven Technology Consulting</a></li>
+          <li><a href="data-engineering-analytics.html">Data Engineering &amp; Analytics</a></li>
+          <li><a href="blockchain-technology.html" class="is-active">Blockchain Technology</a></li>
+        </ul>
+      </li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact Us</a></li>
+    </ul>
+    <div class="mobile-drawer__cta">
+      <a href="contact.html?service=blockchain-technology" class="btn btn--primary">Discuss Your Blockchain Project</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="hero-grid hero-grid--inner">
+          <div class="page-hero__inner">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html">Home</a>
+              <span class="breadcrumb__sep">/</span>
+              <a href="services.html">Services</a>
+              <span class="breadcrumb__sep">/</span>
+              <span>Blockchain Technology</span>
+            </nav>
+            <div>
+              <span class="pill-badge">
+                <span class="pill-badge__dot" aria-hidden="true"></span>
+                04 / Blockchain Technology
+              </span>
+            </div>
+            <h1>Building Trust Through Decentralized Innovation.</h1>
+            <p class="page-hero__subtitle">Secure. Transparent. Connected.</p>
+            <div class="page-hero__lead">
+              <p>
+                Blockchain technology is creating new possibilities for how businesses manage digital transactions, exchange information and establish trust across networks.
+              </p>
+              <p>
+                Smart Vtek helps organizations explore blockchain applications and develop solutions that leverage decentralized architecture, cryptographic security and smart contract capabilities.
+              </p>
+              <p>
+                We focus on identifying practical blockchain opportunities that align with business requirements and support transparent digital operations.
+              </p>
+            </div>
+            <div class="page-hero__actions">
+              <a href="contact.html?service=blockchain-technology" class="btn btn--primary">
+                Discuss Your Blockchain Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="hero-media">
+              <img src="assets/images/service-blockchain.jpg" alt="Blockchain decentralized cryptographic network visualization" loading="eager" />
+              <figcaption class="hero-media__caption">Decentralized Trust</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Blockchain Capabilities -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Our Blockchain Capabilities</span>
+          <h2>Practical Decentralized Architecture for Enterprise Reliability.</h2>
+        </div>
+
+        <div class="card-grid reveal">
+          <div class="card">
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+              </div>
+              <span class="card__index">01</span>
+            </div>
+            <h3>Blockchain Consulting &amp; Strategy</h3>
+            <p>
+              Evaluate blockchain use cases and identify opportunities where decentralized technology can improve business processes.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg>
+              </div>
+              <span class="card__index">02</span>
+            </div>
+            <h3>Smart Contract Development</h3>
+            <p>
+              Develop blockchain-based smart contracts that automate predefined transactions, business rules and digital agreements.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 4.5v11L12 22l-8-4.5v-11L12 2Z"/><path d="m12 22V11"/><path d="m20 6.5-8 4.5-8-4.5"/></svg>
+              </div>
+              <span class="card__index">03</span>
+            </div>
+            <h3>Decentralized Applications</h3>
+            <p>
+              Design and develop decentralized applications that interact with blockchain networks to support innovative digital services.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              </div>
+              <span class="card__index">04</span>
+            </div>
+            <h3>Enterprise Blockchain Integration</h3>
+            <p>
+              Explore blockchain integration with existing business systems to enable secure information sharing and transparent workflows.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business Applications -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-header reveal" style="margin-bottom: 12px;">
+          <span class="eyebrow">Business Applications</span>
+          <h2>High-Trust Use Cases Across Connected Networks.</h2>
+          <p>
+            Blockchain can support applications in supply chain traceability, digital identity, asset tokenization, transaction management and decentralized digital ecosystems.
+          </p>
+        </div>
+
+        <div class="app-tags reveal">
+          <span class="app-tag"><span class="app-tag__dot"></span>Supply Chain Traceability</span>
+          <span class="app-tag"><span class="app-tag__dot"></span>Digital Identity</span>
+          <span class="app-tag"><span class="app-tag__dot"></span>Asset Tokenization</span>
+          <span class="app-tag"><span class="app-tag__dot"></span>Transaction Management</span>
+          <span class="app-tag"><span class="app-tag__dot"></span>Decentralized Digital Ecosystems</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Approach -->
+    <section class="section">
+      <div class="container">
+        <div class="approach-panel reveal">
+          <div>
+            <span class="eyebrow">Our Approach</span>
+            <h2>Secure, Practical &amp; Aligned With Long-Term Goals.</h2>
+          </div>
+          <div class="prose">
+            <p>
+              We focus on understanding business needs, evaluating the suitability of blockchain technology and designing solutions that are secure, practical and aligned with long-term objectives.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Other Services -->
+    <section class="section section--compact section--subtle">
+      <div class="container">
+        <div class="section-header reveal" style="margin-bottom: 32px;">
+          <span class="eyebrow">Explore More Capabilities</span>
+          <h2>Continue Discovering Smart Vtek Services.</h2>
+        </div>
+        <div class="related-grid reveal">
+          <a href="ai-predictive-analytics.html" class="related-card">
+            <span class="related-card__eyebrow">01 / AI</span>
+            <h3>AI &amp; Predictive Analytics</h3>
+            <p>Machine learning, predictive modelling, generative AI, and intelligent automation.</p>
+            <span class="related-card__cta">Explore &rarr;</span>
+          </a>
+          <a href="ai-technology-consulting.html" class="related-card">
+            <span class="related-card__eyebrow">02 / Consulting</span>
+            <h3>AI-driven Technology Consulting</h3>
+            <p>Practical AI adoption roadmaps, digital transformation, and scalable architecture.</p>
+            <span class="related-card__cta">Explore &rarr;</span>
+          </a>
+          <a href="data-engineering-analytics.html" class="related-card">
+            <span class="related-card__eyebrow">03 / Data</span>
+            <h3>Data Engineering &amp; Analytics</h3>
+            <p>Modern data pipelines, warehousing, BI dashboards, and enterprise governance.</p>
+            <span class="related-card__cta">Explore &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner__content">
+            <span class="eyebrow eyebrow--dark">Blockchain Technology</span>
+            <h2>Explore the Possibilities of Blockchain.</h2>
+            <p>
+              Let's identify how decentralized technology can create value for your organization.
+            </p>
+          </div>
+          <div class="cta-banner__action">
+            <a href="contact.html?service=blockchain-technology" class="btn btn--primary">
+              Discuss Your Blockchain Project
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" aria-label="Smart Vtek Home">
+            <img src="assets/logo-light.png" alt="SV | Smart Vtek" />
+          </a>
+          <p>
+            Empowering businesses with Artificial Intelligence, predictive analytics, modern data engineering, and emerging technology solutions.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="ai-predictive-analytics.html">AI &amp; Predictive Analytics</a></li>
+            <li><a href="ai-technology-consulting.html">AI-driven Technology Consulting</a></li>
+            <li><a href="data-engineering-analytics.html">Data Engineering &amp; Analytics</a></li>
+            <li><a href="blockchain-technology.html">Blockchain Technology</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Submit Enquiry</a></li>
+            <li><a href="mailto:info@smartvtek.com">info@smartvtek.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Smart Vtek. All rights reserved.</p>
+        <p class="footer-tagline"><span></span> Intelligence That Drives Innovation.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

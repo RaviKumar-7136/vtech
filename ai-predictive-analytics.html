@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI &amp; Predictive Analytics — Smart Vtek</title>
+  <meta name="description" content="Turning data into intelligence and intelligence into action. Explore Smart Vtek's AI, machine learning, predictive modelling, generative AI, and process automation capabilities." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Smart Vtek Home">
+        <img src="assets/logo.png" alt="SV | Smart Vtek" />
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+
+        <div class="nav-dropdown">
+          <a href="services.html" class="nav-link nav-dropdown__trigger is-active" aria-expanded="false" aria-haspopup="true">
+            Services
+            <svg class="nav-dropdown__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="nav-dropdown__panel" role="menu">
+            <div class="dropdown-grid">
+              <a href="ai-predictive-analytics.html" class="dropdown-item is-active" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/><circle cx="12" cy="12" r="3.5"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">AI &amp; Predictive Analytics</span>
+                  <span class="dropdown-item__desc">Machine learning, forecasting, and generative AI.</span>
+                </span>
+              </a>
+              <a href="ai-technology-consulting.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">AI-driven Technology Consulting</span>
+                  <span class="dropdown-item__desc">AI strategy, transformation, and architecture.</span>
+                </span>
+              </a>
+              <a href="data-engineering-analytics.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">Data Engineering &amp; Analytics</span>
+                  <span class="dropdown-item__desc">Pipelines, warehousing, BI, and governance.</span>
+                </span>
+              </a>
+              <a href="blockchain-technology.html" class="dropdown-item" role="menuitem">
+                <span class="dropdown-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 4.5v11L12 22l-8-4.5v-11L12 2Z"/><path d="m12 22V11"/><path d="m20 6.5-8 4.5-8-4.5"/></svg>
+                </span>
+                <span>
+                  <span class="dropdown-item__title">Blockchain Technology</span>
+                  <span class="dropdown-item__desc">Smart contracts, dApps, and enterprise trust.</span>
+                </span>
+              </a>
+            </div>
+            <div class="dropdown-footer">
+              <span class="dropdown-footer__label">Explore all capabilities</span>
+              <a href="services.html" class="dropdown-footer__link">All Services &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Get in Touch</a>
+        <button class="mobile-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" aria-label="Mobile navigation">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+      <li>
+        <button class="mobile-nav-link is-active" type="button" data-mobile-services aria-expanded="true">
+          Services
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="transform: rotate(180deg);"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="mobile-subnav is-open">
+          <li><a href="services.html">All Services Overview</a></li>
+          <li><a href="ai-predictive-analytics.html" class="is-active">AI &amp; Predictive Analytics</a></li>
+          <li><a href="ai-technology-consulting.html">AI-driven Technology Consulting</a></li>
+          <li><a href="data-engineering-analytics.html">Data Engineering &amp; Analytics</a></li>
+          <li><a href="blockchain-technology.html">Blockchain Technology</a></li>
+        </ul>
+      </li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact Us</a></li>
+    </ul>
+    <div class="mobile-drawer__cta">
+      <a href="contact.html?service=ai-predictive-analytics" class="btn btn--primary">Talk to Our AI Experts</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="hero-grid hero-grid--inner">
+          <div class="page-hero__inner">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="index.html">Home</a>
+              <span class="breadcrumb__sep">/</span>
+              <a href="services.html">Services</a>
+              <span class="breadcrumb__sep">/</span>
+              <span>AI &amp; Predictive Analytics</span>
+            </nav>
+            <div>
+              <span class="pill-badge">
+                <span class="pill-badge__dot" aria-hidden="true"></span>
+                01 / AI &amp; Predictive Analytics
+              </span>
+            </div>
+            <h1>Turning Data Into Intelligence. Turning Intelligence Into Action.</h1>
+            <p class="page-hero__subtitle">Unlock the potential of Artificial Intelligence and predictive analytics to make smarter business decisions.</p>
+            <div class="page-hero__lead">
+              <p>
+                Businesses generate enormous amounts of data every day. The real opportunity lies in understanding that data, identifying hidden patterns and using those insights to anticipate what comes next.
+              </p>
+              <p>
+                At Smart Vtek, we help organizations leverage AI, machine learning and advanced analytics to develop intelligent solutions that improve business performance, automate processes and support better decision-making.
+              </p>
+            </div>
+            <div class="page-hero__actions">
+              <a href="contact.html?service=ai-predictive-analytics" class="btn btn--primary">
+                Talk to Our AI Experts
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="hero-media">
+              <img src="assets/images/service-ai-analytics.jpg" alt="AI and Predictive Analytics trajectory and intelligence visualization" loading="eager" />
+              <figcaption class="hero-media__caption">Predictive Intelligence</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our AI Capabilities -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Our AI Capabilities</span>
+          <h2>Practical AI Systems Designed for Real-World Impact.</h2>
+        </div>
+
+        <div class="card-grid reveal">
+          <div class="card">
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/><circle cx="12" cy="12" r="3.5"/></svg>
+              </div>
+              <span class="card__index">01</span>
+            </div>
+            <h3>Artificial Intelligence &amp; Machine Learning</h3>
+            <p>
+              Develop intelligent systems that learn from data, recognize patterns and support complex business processes through machine learning and AI-driven applications.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+              </div>
+              <span class="card__index">02</span>
+            </div>
+            <h3>Predictive Analytics &amp; Modelling</h3>
+            <p>
+              Use historical and real-time data to forecast trends, anticipate customer behaviour, identify potential risks and support proactive business planning.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3Z"/></svg>
+              </div>
+              <span class="card__index">03</span>
+            </div>
+            <h3>Generative AI Solutions</h3>
+            <p>
+              Explore the possibilities of Generative AI through intelligent assistants, knowledge-based applications, document processing and AI-powered business workflows.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card__top">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09c-.66 0-1.25.4-1.51 1Z"/></svg>
+              </div>
+              <span class="card__index">04</span>
+            </div>
+            <h3>Intelligent Process Automation</h3>
+            <p>
+              Combine AI and automation to simplify repetitive activities, improve productivity and enable more efficient business operations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Business Applications -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-header reveal" style="margin-bottom: 12px;">
+          <span class="eyebrow">Business Applications</span>
+          <h2>Where AI Creates Measurable Value.</h2>
+          <p>
+            Our AI capabilities can be applied across sales forecasting, customer analytics, demand planning, fraud detection, operational optimization and intelligent information management.
+          </p>
+        </div>
+
+        <div class="app-tags reveal">
+          <span class="app-tag"><span class="app-tag__dot"></span>Sales Forecasting</span>
+          <span class="app-tag"><span class="app-tag__dot"></span>Customer Analytics</span>
+          <span class="app-tag"><span class="app-tag__dot"></span>Demand Planning</span>
+          <span class="app-tag"><span class="app-tag__dot"></span>Fraud Detection</span>
+          <span class="app-tag"><span class="app-tag__dot"></span>Operational Optimization</span>
+          <span class="app-tag"><span class="app-tag__dot"></span>Intelligent Information Management</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Approach -->
+    <section class="section">
+      <div class="container">
+        <div class="approach-panel reveal">
+          <div>
+            <span class="eyebrow">Our Approach</span>
+            <h2>From Opportunity Discovery to Continuous Improvement.</h2>
+          </div>
+          <div class="prose">
+            <p>
+              We begin by identifying suitable AI opportunities, evaluating data readiness and defining the right solution architecture. From model development to deployment and continuous improvement, we focus on building AI solutions that address practical business requirements.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Other Services -->
+    <section class="section section--compact section--subtle">
+      <div class="container">
+        <div class="section-header reveal" style="margin-bottom: 32px;">
+          <span class="eyebrow">Explore More Capabilities</span>
+          <h2>Continue Discovering Smart Vtek Services.</h2>
+        </div>
+        <div class="related-grid reveal">
+          <a href="ai-technology-consulting.html" class="related-card">
+            <span class="related-card__eyebrow">02 / Consulting</span>
+            <h3>AI-driven Technology Consulting</h3>
+            <p>Practical AI adoption roadmaps, digital transformation, and scalable architecture.</p>
+            <span class="related-card__cta">Explore &rarr;</span>
+          </a>
+          <a href="data-engineering-analytics.html" class="related-card">
+            <span class="related-card__eyebrow">03 / Data</span>
+            <h3>Data Engineering &amp; Analytics</h3>
+            <p>Modern data pipelines, warehousing, BI dashboards, and enterprise governance.</p>
+            <span class="related-card__cta">Explore &rarr;</span>
+          </a>
+          <a href="blockchain-technology.html" class="related-card">
+            <span class="related-card__eyebrow">04 / Blockchain</span>
+            <h3>Blockchain Technology</h3>
+            <p>Smart contracts, decentralized apps, and secure enterprise integration.</p>
+            <span class="related-card__cta">Explore &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner__content">
+            <span class="eyebrow eyebrow--dark">AI &amp; Predictive Analytics</span>
+            <h2>Make Intelligence Your Competitive Advantage.</h2>
+            <p>
+              Let's explore how AI and predictive analytics can transform the way your business operates.
+            </p>
+          </div>
+          <div class="cta-banner__action">
+            <a href="contact.html?service=ai-predictive-analytics" class="btn btn--primary">
+              Talk to Our AI Experts
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" aria-label="Smart Vtek Home">
+            <img src="assets/logo-light.png" alt="SV | Smart Vtek" />
+          </a>
+          <p>
+            Empowering businesses with Artificial Intelligence, predictive analytics, modern data engineering, and emerging technology solutions.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="ai-predictive-analytics.html">AI &amp; Predictive Analytics</a></li>
+            <li><a href="ai-technology-consulting.html">AI-driven Technology Consulting</a></li>
+            <li><a href="data-engineering-analytics.html">Data Engineering &amp; Analytics</a></li>
+            <li><a href="blockchain-technology.html">Blockchain Technology</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Submit Enquiry</a></li>
+            <li><a href="mailto:info@smartvtek.com">info@smartvtek.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Smart Vtek. All rights reserved.</p>
+        <p class="footer-tagline"><span></span> Intelligence That Drives Innovation.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
